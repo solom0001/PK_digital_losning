@@ -1,0 +1,85 @@
+* {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  --primary-col: #151515;
+  --secondary-col: #5465ff;
+  --accent-col: #d30c7b;
+}
+
+.space-grotesk-pk {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+h1 {
+  font-family: Space Grotesk;
+  font-size: 115px;
+}
+h2 {
+  font-family: serif;
+  font-size: 49px;
+}
+h3 {
+  font-family: Helvetica;
+  font-size: 39px;
+}
+p {
+  font-family: Helvetica;
+  font-size: 22px;
+}
+
+body {
+  background-color: var(--primary-col);
+}
+main {
+  /* padding: 0px 25px; */
+  color: white;
+}
+
+/********  HERO SEC  *********/
+.hero_overview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 95vh;
+  padding: 0px 25px;
+}
+
+.grid1_5-4 {
+}
+.grid1_5-4 h1 {
+  margin-bottom: 25px;
+}
+.grid1_5-4 p {
+  color: var(--secondary-col);
+}
+#case1 {
+}
+#case2 {
+}
+#case2 .tiny_case {
+  display: flex;
+  width: 100%;
+  text-align: right;
+}
+
+/********  ABOUT ME  *********/
+
+.about_me {
+  padding: 0px 25px;
+  background: linear-gradient(to bottom, var(--primary-col), var(--primary-col), var(--secondary-col)), url(/assets/blendSwirl.webp);
+  background-blend-mode: difference;
+}
+#desc {
+}
+#pic {
+}
+#sub_head {
+}
+#doodle {
+}
